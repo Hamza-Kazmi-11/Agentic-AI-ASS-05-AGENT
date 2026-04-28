@@ -1,0 +1,24 @@
+--- GENERAL QUESTIONS ---
+
+- Tell me about yourself
+- Explain your projects
+- Why AI/ML?
+
+--- PROJECT QUESTIONS ---
+
+- Explain your CNN project
+- How did you improve accuracy?
+- What challenges did you face?
+
+--- TECHNICAL QUESTIONS ---
+
+- What is gradient boosting?
+- What is hyperparameter tuning?
+- Explain data preprocessing
+- Difference between training and testing
+
+--- BEHAVIORAL QUESTIONS ---
+
+- Describe a challenge
+- How do you handle deadlines?
+- Teamwork experience

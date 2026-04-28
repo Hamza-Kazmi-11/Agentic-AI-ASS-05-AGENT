@@ -1,0 +1,32 @@
+--- DEEP LEARNING BASICS ---
+
+- Deep Learning uses neural networks
+- Layers: input, hidden, output
+- Activation functions: ReLU, Sigmoid, Softmax
+
+--- CNN (CONVOLUTIONAL NEURAL NETWORK) ---
+
+- Used for image processing
+- Convolution extracts features
+- Pooling reduces dimensions
+- Fully connected layers for classification
+
+--- TRAINING PROCESS ---
+
+- Forward pass
+- Loss calculation
+- Backpropagation
+- Weight update
+
+--- OPTIMIZATION ---
+
+- Gradient Descent
+- Learning rate tuning
+- Regularization
+
+--- INTERVIEW QUESTIONS ---
+
+- What is CNN?
+- Why use ReLU?
+- What is backpropagation?
+- Difference between ANN and CNN?

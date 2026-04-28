@@ -1,0 +1,22 @@
+--- PROJECT EXPLANATION GUIDE ---
+
+Satellite Image Classification:
+- Used CNN for classification
+- Applied data augmentation
+- Achieved 92% accuracy
+
+Predictive Modeling:
+- Cleaned dataset
+- Used gradient boosting
+- Achieved 97% accuracy
+
+Autonomous Robot:
+- Used ROS for navigation
+- Applied sensor fusion
+- Achieved real-time detection
+
+--- INTERVIEW QUESTIONS ---
+
+- Explain your best project
+- What technologies did you use?
+- What improvements can be made?

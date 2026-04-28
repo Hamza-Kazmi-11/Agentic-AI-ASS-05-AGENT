@@ -1,0 +1,72 @@
+--- NAME ---
+Syed Hamza Saeed Kazmi
+
+--- ROLE ---
+AI & Machine Learning Engineer
+
+--- CONTACT ---
+Email: hamzasaeedkazmi@gmail.com
+Location: Multan, Pakistan
+
+--- SUMMARY ---
+Aspiring AI and Machine Learning Engineer with experience in computer vision, predictive modeling, and autonomous systems. Skilled in building ML models for real-world applications with high accuracy and optimization.
+
+--- CORE SKILLS ---
+python, c++, machine learning, deep learning, computer vision, nlp, tensorflow, keras, scikit-learn, opencv, data preprocessing, predictive modeling, git, linux
+
+--- PROGRAMMING ---
+- Python
+- C++
+
+--- FRAMEWORKS & LIBRARIES ---
+- Scikit-learn
+- TensorFlow
+- Keras
+- OpenCV
+
+--- DOMAINS ---
+- Computer Vision
+- Natural Language Processing
+- Healthcare AI
+
+--- TOOLS ---
+- Jupyter Notebook
+- Git
+- Linux
+
+--- EXPERIENCE ---
+Embedded Systems Engineer Intern (Jan 2025 – May 2025)
+Company: Muxtronics
+
+- Built predictive analytics models reducing equipment failure by 35%
+- Integrated ML in IoT agriculture systems improving yield prediction to 91%
+- Automated inspection using computer vision, improving efficiency by 48%
+
+--- PROJECTS ---
+
+Satellite Image Classification
+- CNN model with 92% precision
+- Transfer learning optimization
+- Image preprocessing and augmentation
+
+Predictive Modeling System
+- Data cleaning pipelines
+- Gradient boosting models (97% accuracy)
+- Hyperparameter tuning
+
+Autonomous Delivery Robot
+- ROS-based navigation system
+- Sensor fusion
+- Real-time obstacle detection (95% accuracy)
+
+--- EDUCATION ---
+BS Artificial Intelligence
+FAST NUCES (2022 – 2026)
+
+--- ACHIEVEMENTS ---
+- Dean’s List (FAST NUCES)
+- AI Healthcare Certification
+- Machine Learning Bootcamp
+
+--- KEY KEYWORDS ---
+python, machine learning, deep learning, cnn, tensorflow, keras, opencv, computer vision, predictive modeling, nlp, data preprocessing

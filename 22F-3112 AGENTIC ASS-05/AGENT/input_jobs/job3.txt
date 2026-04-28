@@ -1,0 +1,35 @@
+--- JOB TITLE ---
+Data Scientist (Machine Learning)
+
+--- COMPANY ---
+Analytics Hub
+
+--- LOCATION ---
+Remote
+
+--- JOB TYPE ---
+Full-time
+
+--- ROLE SUMMARY ---
+Looking for a Data Scientist to analyze data, build predictive models, and generate insights for business decision-making.
+
+--- KEY RESPONSIBILITIES ---
+- Analyze datasets and clean data
+- Build predictive models
+- Perform statistical analysis
+- Visualize results
+- Collaborate with teams
+
+--- REQUIRED SKILLS ---
+- Python
+- Machine Learning
+- Pandas, NumPy
+- Data analysis
+- Predictive modeling
+- Statistics
+
+--- KEY KEYWORDS ---
+python, machine learning, pandas, numpy, data analysis, predictive modeling, statistics
+
+--- NOTES ---
+Good match for predictive modeling projects

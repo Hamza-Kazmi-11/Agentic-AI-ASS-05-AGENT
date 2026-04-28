@@ -1,0 +1,28 @@
+--- NLP BASICS ---
+
+- NLP processes human language
+- Text preprocessing: tokenization, stopword removal
+
+--- REPRESENTATION ---
+
+- Bag of Words
+- TF-IDF
+- Word embeddings
+
+--- MODELS ---
+
+- RNN for sequence data
+- Transformers for modern NLP
+
+--- APPLICATIONS ---
+
+- Chatbots
+- Sentiment analysis
+- Text classification
+
+--- INTERVIEW QUESTIONS ---
+
+- What is NLP?
+- What is tokenization?
+- Difference between TF-IDF and embeddings?
+- What are transformers?

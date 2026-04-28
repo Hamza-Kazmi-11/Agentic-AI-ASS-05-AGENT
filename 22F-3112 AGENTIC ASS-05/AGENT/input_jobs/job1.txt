@@ -1,0 +1,36 @@
+--- JOB TITLE ---
+Machine Learning Engineer
+
+--- COMPANY ---
+DataVision AI
+
+--- LOCATION ---
+Lahore, Pakistan
+
+--- JOB TYPE ---
+Full-time
+
+--- ROLE SUMMARY ---
+We are looking for a Machine Learning Engineer to develop, train, and deploy ML models for real-world applications in computer vision and predictive analytics.
+
+--- KEY RESPONSIBILITIES ---
+- Build and train ML models
+- Perform data preprocessing and feature engineering
+- Evaluate models using performance metrics
+- Optimize models for accuracy and efficiency
+- Deploy models using APIs
+
+--- REQUIRED SKILLS ---
+- Python
+- Machine Learning
+- Scikit-learn
+- TensorFlow / Keras
+- Data preprocessing
+- Model evaluation
+- APIs
+
+--- KEY KEYWORDS ---
+python, machine learning, scikit-learn, tensorflow, keras, data preprocessing, model evaluation, api
+
+--- NOTES ---
+Strong ML fundamentals role with focus on model building and deployment

@@ -1,0 +1,30 @@
+--- MACHINE LEARNING FUNDAMENTALS ---
+
+- Machine Learning is a subset of AI that learns patterns from data
+- Supervised learning uses labeled data (classification, regression)
+- Unsupervised learning finds patterns (clustering, PCA)
+
+--- MODEL TYPES ---
+
+- Regression: Linear Regression, Polynomial Regression
+- Classification: Logistic Regression, SVM, Decision Trees
+- Ensemble: Random Forest, Gradient Boosting
+
+--- MODEL EVALUATION ---
+
+- Accuracy, Precision, Recall, F1-score
+- Confusion Matrix
+- Cross-validation
+
+--- OVERFITTING & UNDERFITTING ---
+
+- Overfitting: model memorizes data
+- Underfitting: model too simple
+- Solution: regularization, more data, tuning
+
+--- INTERVIEW QUESTIONS ---
+
+- What is supervised learning?
+- Difference between classification and regression?
+- What is overfitting?
+- Explain cross-validation

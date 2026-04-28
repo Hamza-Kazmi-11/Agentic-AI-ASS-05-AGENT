@@ -1,0 +1,33 @@
+--- COMPUTER VISION BASICS ---
+
+- Computer vision enables machines to interpret images
+- Tasks: classification, detection, segmentation
+
+--- IMAGE PROCESSING ---
+
+- Image resizing
+- Normalization
+- Augmentation
+
+--- OBJECT DETECTION ---
+
+- YOLO (You Only Look Once)
+- Detects objects in real-time
+
+--- IMAGE CLASSIFICATION ---
+
+- CNN-based classification
+- Transfer learning improves performance
+
+--- REAL-WORLD APPLICATIONS ---
+
+- Surveillance systems
+- Autonomous vehicles
+- Medical imaging
+
+--- INTERVIEW QUESTIONS ---
+
+- What is computer vision?
+- What is YOLO?
+- Difference between detection and classification?
+- What is image augmentation?

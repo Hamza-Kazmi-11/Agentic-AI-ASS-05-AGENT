@@ -1,0 +1,36 @@
+--- JOB TITLE ---
+Computer Vision Engineer
+
+--- COMPANY ---
+VisionTech Solutions
+
+--- LOCATION ---
+Islamabad, Pakistan
+
+--- JOB TYPE ---
+Full-time
+
+--- ROLE SUMMARY ---
+Hiring a Computer Vision Engineer to develop image processing and object detection systems using deep learning techniques.
+
+--- KEY RESPONSIBILITIES ---
+- Build image classification and detection models
+- Use CNN architectures for vision tasks
+- Perform image preprocessing and augmentation
+- Optimize models for real-time performance
+- Work with OpenCV and deep learning frameworks
+
+--- REQUIRED SKILLS ---
+- Python
+- Computer Vision
+- CNN
+- OpenCV
+- TensorFlow / PyTorch
+- Image processing
+- Deep learning
+
+--- KEY KEYWORDS ---
+computer vision, cnn, opencv, tensorflow, pytorch, image processing, deep learning
+
+--- NOTES ---
+Highly aligned with CV projects like satellite classification and robotics
